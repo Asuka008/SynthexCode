@@ -32,7 +32,7 @@ SynthexCode is a fast, keyboard-first AI coding assistant for the terminal, buil
 Requires **Python 3.11+** and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/Asuka008/SynthexCode.git
+git clone <your-repo-url>
 cd SynthexCode
 uv sync
 ```
@@ -109,4 +109,3 @@ uv run pytest
 ## License
 
 TBD
-
